@@ -1,14 +1,31 @@
 import { LOCALHOST } from "../../constants";
 import { isBlockedUrl } from "./isBlockedUrl";
 
-export function formatUrl(url: string): string {
-  const https = "https://";
-  const http = "http://";
+const http = "http://";
+const https = "https://";
+const allowedSchemes = [http, https, "mailto:", "tel:", "ftp://"];
+const localhostIp = "127.0.0.1";
 
-  if (url.startsWith(https) || url.startsWith(http) || isBlockedUrl(url)) {
+export function formatUrl(url: string): string {
+  const lowerCaseUrl = url.toLowerCase();
+
+  if (
+    isBlockedUrl(url) ||
+    allowedSchemes.some((scheme) => lowerCaseUrl.startsWith(scheme))
+  ) {
     return url;
   }
 
-  if (url.startsWith(`${LOCALHOST}:`)) return `${http}${url}`;
+  if (
+    lowerCaseUrl === LOCALHOST ||
+    lowerCaseUrl.startsWith(`${LOCALHOST}:`) ||
+    lowerCaseUrl.startsWith(`${LOCALHOST}/`) ||
+    lowerCaseUrl === localhostIp ||
+    lowerCaseUrl.startsWith(`${localhostIp}:`) ||
+    lowerCaseUrl.startsWith(`${localhostIp}/`)
+  ) {
+    return `${http}${url}`;
+  }
+
   return `${https}${url}`;
 }

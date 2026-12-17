@@ -3,8 +3,13 @@ export function isBlockedUrl(url: string): boolean {
     "about:",
     "brave://",
     "chrome://",
+    "chrome-extension://",
     "edge://",
+    "file://",
+    "javascript:",
+    "moz-extension://",
     "opera://",
+    "view-source:",
     "vivaldi://",
   ];
 
