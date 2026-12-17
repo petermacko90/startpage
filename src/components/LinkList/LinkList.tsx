@@ -4,7 +4,7 @@ import { MAX_INDEX_FOR_NUMBER_BADGE } from "../../constants";
 import { updateLinks } from "../../storage/localStorage/links";
 import { useDropMonitor } from "../../hooks/useDropMonitor";
 import { useFlipAnimation } from "../../hooks/useFlipAnimation";
-import { handleArrowKeys } from "../../utils/handleArrowKeys";
+import { handleArrowKeys } from "../../utils/keys/handleArrowKeys";
 import EditButton from "../Button/EditButton";
 import LinkItem from "../LinkItem/LinkItem";
 import NumberBadge from "../NumberBadge/NumberBadge";

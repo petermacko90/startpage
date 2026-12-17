@@ -12,7 +12,7 @@ import { useFlipAnimation } from "../../hooks/useFlipAnimation";
 import { useFocusAfterLoading } from "../../hooks/useFocusAfterLoading";
 import { useFocusById } from "../../hooks/useFocusById";
 import { getNeighborId } from "../../utils/getNeighborId";
-import { handleArrowKeys } from "../../utils/handleArrowKeys";
+import { handleArrowKeys } from "../../utils/keys/handleArrowKeys";
 import { t } from "../../utils/i18n";
 import AddCategory from "../AddEditCategory/AddCategory";
 import BookmarksImport from "../BookmarksImport/BookmarksImport";

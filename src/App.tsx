@@ -3,7 +3,7 @@ import { initialState, reducer } from "./state/reducer";
 import type { Category } from "./state/models";
 import { StateContext } from "./state/context";
 import { getState } from "./storage/localStorage/common";
-import { handleNumericKeys } from "./utils/handleNumericKeys";
+import { handleNumericKeys } from "./utils/keys/handleNumericKeys";
 import CategoryList from "./components/CategoryList/CategoryList";
 import WallpaperContainer from "./components/Wallpaper/WallpaperContainer";
 import "./App.css";

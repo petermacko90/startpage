@@ -5,7 +5,7 @@ import { selectLink } from "../../state/selectors";
 import { deleteLink } from "../../storage/localStorage/links";
 import { removeCustomIcon } from "../../storage/customIcon";
 import { getNeighborId } from "../../utils/getNeighborId";
-import { handleNumericKeys } from "../../utils/handleNumericKeys";
+import { handleNumericKeys } from "../../utils/keys/handleNumericKeys";
 import { isBlockedUrl } from "../../utils/isBlockedUrl";
 import { t } from "../../utils/i18n";
 import { useDeleteWithUndo } from "../../hooks/useDeleteWithUndo";
