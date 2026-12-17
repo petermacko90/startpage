@@ -1,13 +1,13 @@
 import { useContext, useState, type RefObject } from "react";
 import { StateContext } from "../../state/context";
 import { type Category, type Link } from "../../state/models";
-import { LOCALHOST } from "../../constants";
 import { selectLink, selectLinks } from "../../state/selectors";
 import { createLink, updateLink } from "../../storage/localStorage/links";
 import { useImageUpload } from "../../hooks/useImageUpload";
 import { getIconType, type IconType } from "../../utils/getIconType";
-import { isBlockedUrl } from "../../utils/isBlockedUrl";
+import { formatUrl } from "../../utils/url/formatUrl";
 import { isValidEmoji } from "../../utils/emojiUtils";
+import { isValidUrl } from "../../utils/url/isValidUrl";
 import { t } from "../../utils/i18n";
 import Button from "../Button/Button";
 import EmojiInput from "../Form/EmojiInput";
@@ -69,15 +69,6 @@ export default function AddEditLink({
     handleIconDelete,
   } = useImageUpload(link?.customIconId, setCustomIconError);
 
-  function isValidUrl(url: string): boolean {
-    try {
-      new URL(url);
-      return true;
-    } catch {
-      return false;
-    }
-  }
-
   function handleSave() {
     if (!url.trim()) {
       setUrlError(t("urlRequired"));
@@ -135,18 +126,6 @@ export default function AddEditLink({
 
       setTimeout(() => textInputRef.current?.focus(), 50);
     }
-  }
-
-  function formatUrl(url: string): string {
-    const https = "https://";
-    const http = "http://";
-
-    if (url.startsWith(https) || url.startsWith(http) || isBlockedUrl(url)) {
-      return url;
-    }
-
-    if (url.startsWith(`${LOCALHOST}:`)) return `${http}${url}`;
-    return `${https}${url}`;
   }
 
   return (
