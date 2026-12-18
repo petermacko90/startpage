@@ -1,5 +1,5 @@
-import { useEffect, useReducer, useState } from "react";
-import { initialState, reducer } from "./state/reducer";
+import { useEffect, useState } from "react";
+import { initialState } from "./state/context";
 import type { Category } from "./state/models";
 import { StateContext } from "./state/context";
 import { getState } from "./storage/localStorage/common";
@@ -9,12 +9,12 @@ import WallpaperContainer from "./components/Wallpaper/WallpaperContainer";
 import "./App.css";
 
 export default function App() {
-  const [state, dispatch] = useReducer(reducer, initialState);
+  const [state, setState] = useState(initialState);
   const [isLoading, setIsLoading] = useState<boolean>(true);
 
   useEffect(() => {
     getState().then((state) => {
-      dispatch({ type: "fetched", payload: state });
+      setState(state);
       setIsLoading(false);
     });
 
@@ -23,12 +23,9 @@ export default function App() {
       areaName: chrome.storage.AreaName,
     ) => {
       if (areaName === "local" && (changes.categories || changes.undoState)) {
-        dispatch({
-          type: "fetched",
-          payload: {
-            categories: changes.categories.newValue as Category[],
-            undoState: changes.undoState?.newValue as Category[] | undefined,
-          },
+        setState({
+          categories: changes.categories.newValue as Category[],
+          undoState: changes.undoState?.newValue as Category[] | undefined,
         });
       }
     };
