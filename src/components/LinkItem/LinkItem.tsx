@@ -1,6 +1,6 @@
 import type { MouseEvent } from "react";
 import type { Link } from "../../state/models";
-import { useDragAndDrop } from "../../hooks/useDragAndDrop";
+import { useDragAndDrop } from "../../hooks/dragAndDrop/useDragAndDrop";
 import { useErrorToast } from "../../hooks/useErrorToast";
 import { getHostname } from "../../utils/url/getHostname";
 import { t } from "../../utils/i18n";

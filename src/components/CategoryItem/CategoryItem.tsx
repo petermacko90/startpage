@@ -1,7 +1,7 @@
 import { useState, type Dispatch, type SetStateAction } from "react";
 import { MAX_INDEX_FOR_NUMBER_BADGE } from "../../constants";
 import type { Category } from "../../state/models";
-import { useDragAndDrop } from "../../hooks/useDragAndDrop";
+import { useDragAndDrop } from "../../hooks/dragAndDrop/useDragAndDrop";
 import { getHostname } from "../../utils/url/getHostname";
 import { t } from "../../utils/i18n";
 import CategoryModal from "../CategoryModal/CategoryModal";

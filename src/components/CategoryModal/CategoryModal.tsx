@@ -11,7 +11,7 @@ import { t } from "../../utils/i18n";
 import { useDeleteWithUndo } from "../../hooks/useDeleteWithUndo";
 import { useDialog } from "../../hooks/useDialog";
 import { useErrorToast } from "../../hooks/useErrorToast";
-import { useFocusById } from "../../hooks/useFocusById";
+import { useFocusById } from "../../hooks/focus/useFocusById";
 import AddEditLink from "../AddEditLink/AddEditLink";
 import Button from "../Button/Button";
 import LinkList from "../LinkList/LinkList";

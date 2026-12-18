@@ -3,7 +3,7 @@ import { importCategories } from "../../storage/localStorage/categories";
 import { t } from "../../utils/i18n";
 import { useDialog } from "../../hooks/useDialog";
 import { useErrorToast } from "../../hooks/useErrorToast";
-import { useFocusAfterLoading } from "../../hooks/useFocusAfterLoading";
+import { useFocusAfterLoading } from "../../hooks/focus/useFocusAfterLoading";
 import BookmarkItems from "./BookmarkItems";
 import Button from "../Button/Button";
 import Dialog from "../Dialog/Dialog";

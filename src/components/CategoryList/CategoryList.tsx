@@ -7,10 +7,10 @@ import {
 } from "../../storage/localStorage/categories";
 import { removeCustomIcon } from "../../storage/customIcon";
 import { useDeleteWithUndo } from "../../hooks/useDeleteWithUndo";
-import { useDropMonitor } from "../../hooks/useDropMonitor";
-import { useFlipAnimation } from "../../hooks/useFlipAnimation";
-import { useFocusAfterLoading } from "../../hooks/useFocusAfterLoading";
-import { useFocusById } from "../../hooks/useFocusById";
+import { useDropMonitor } from "../../hooks/dragAndDrop/useDropMonitor";
+import { useFlipAnimation } from "../../hooks/dragAndDrop/useFlipAnimation";
+import { useFocusAfterLoading } from "../../hooks/focus/useFocusAfterLoading";
+import { useFocusById } from "../../hooks/focus/useFocusById";
 import { getNeighborId } from "../../utils/getNeighborId";
 import { handleArrowKeys } from "../../utils/keys/handleArrowKeys";
 import { t } from "../../utils/i18n";

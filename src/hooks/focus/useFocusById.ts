@@ -1,5 +1,5 @@
 import { useCallback, useState } from "react";
-import type { Category, Link } from "../state/models";
+import type { Category, Link } from "../../state/models";
 
 export function useFocusById() {
   const [idToFocus, setIdToFocus] = useState<
