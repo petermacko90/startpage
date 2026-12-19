@@ -1,4 +1,3 @@
-// @vitest-environment happy-dom
 import type { RefObject } from "react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { handleArrowKeys } from "./handleArrowKeys";

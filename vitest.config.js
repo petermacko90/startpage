@@ -7,5 +7,7 @@ export default defineConfig({
       include: ["src/**/*.{ts,tsx}"],
       exclude: ["src/main.tsx", "src/constants.ts", "src/state/models.ts"],
     },
+    setupFiles: "src/test/setup.ts",
+    environment: "happy-dom",
   },
 });
