@@ -9,7 +9,12 @@ export default function EditButton({
   action: MouseEventHandler<HTMLButtonElement>;
 }) {
   return (
-    <button className="edit-button" title={t("edit")} onClick={action}>
+    <button
+      className="edit-button"
+      title={t("edit")}
+      aria-label={t("edit")}
+      onClick={action}
+    >
       <EditSquare size={20} />
     </button>
   );
