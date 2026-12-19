@@ -30,8 +30,7 @@ export function handleArrowKeys<
     "grid-template-columns",
   );
 
-  const columnsCount =
-    gridTemplateColumns.split(" ").filter(Boolean).length || 1;
+  const columnsCount = gridTemplateColumns.split(" ").filter(Boolean).length;
 
   let nextIndex = currentIndex;
 
