@@ -1,6 +1,6 @@
 import type { Dispatch, RefObject, SetStateAction } from "react";
-import type { IconType } from "../../utils/getIconType";
-import { t } from "../../utils/i18n";
+import type { IconType } from "../../../utils/getIconType";
+import { t } from "../../../utils/i18n";
 import "./IconSelector.css";
 
 export default function IconSelector({
