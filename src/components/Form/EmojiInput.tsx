@@ -2,7 +2,7 @@ import type { Dispatch, SetStateAction } from "react";
 import { KEY_BACKSPACE } from "../../constants";
 import { getLastGrapheme } from "../../utils/emojiUtils";
 import { t } from "../../utils/i18n";
-import FormField from "./FormField";
+import FormField from "./FormField/FormField";
 import TextInput from "./TextInput";
 
 export default function EmojiInput({

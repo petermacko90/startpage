@@ -12,7 +12,7 @@ import { t } from "../../utils/i18n";
 import Button from "../Button/Button";
 import EmojiInput from "../Form/EmojiInput";
 import Form from "../Form/Form";
-import FormField from "../Form/FormField";
+import FormField from "../Form/FormField/FormField";
 import IconSelector from "../Form/IconSelector/IconSelector";
 import ImageUpload from "../Form/ImageUpload";
 import InfoText from "../InfoText/InfoText";
