@@ -22,7 +22,9 @@ export default function Toast(props: UndoToastProps | ErrorToastProps) {
   return (
     <div
       className={`toast ${props.show ? "show" : "hide"}${props.type === "error" ? " error" : ""}`}
+      role={props.type === "error" ? "alert" : "status"}
       inert={!props.show}
+      aria-hidden={!props.show}
     >
       <span className="toast-text">{props.text}</span>
       {props.type === "undo" && (
