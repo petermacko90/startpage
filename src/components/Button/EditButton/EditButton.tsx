@@ -1,6 +1,6 @@
 import type { MouseEventHandler } from "react";
 import { EditSquare } from "@material-symbols-svg/react/icons/edit-square";
-import { t } from "../../utils/i18n";
+import { t } from "../../../utils/i18n";
 import "./EditButton.css";
 
 export default function EditButton({

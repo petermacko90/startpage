@@ -5,7 +5,7 @@ import { updateLinks } from "../../storage/localStorage/links";
 import { useDropMonitor } from "../../hooks/dragAndDrop/useDropMonitor";
 import { useFlipAnimation } from "../../hooks/dragAndDrop/useFlipAnimation";
 import { handleArrowKeys } from "../../utils/keys/handleArrowKeys";
-import EditButton from "../Button/EditButton";
+import EditButton from "../Button/EditButton/EditButton";
 import LinkItem from "../LinkItem/LinkItem";
 import NumberBadge from "../NumberBadge/NumberBadge";
 import "./LinkList.css";

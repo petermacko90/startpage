@@ -6,7 +6,7 @@ import { getHostname } from "../../utils/url/getHostname";
 import { t } from "../../utils/i18n";
 import CategoryModal from "../CategoryModal/CategoryModal";
 import EditCategory from "../AddEditCategory/EditCategory";
-import EditButton from "../Button/EditButton";
+import EditButton from "../Button/EditButton/EditButton";
 import NumberBadge from "../NumberBadge/NumberBadge";
 import PageIcon from "../PageIcon/PageIcon";
 import "./CategoryItem.css";
