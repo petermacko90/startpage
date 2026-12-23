@@ -7,7 +7,7 @@ import {
 import { Add } from "@material-symbols-svg/react/icons/add";
 import { t } from "../../utils/i18n";
 import AddCategoryDialog from "./AddCategoryDialog";
-import AddImportCategoryButton from "../Button/AddImportCategoryButton";
+import AddImportCategoryButton from "../Button/AddImportCategoryButton/AddImportCategoryButton";
 
 export default function AddCategory({
   setIdToFocus,
