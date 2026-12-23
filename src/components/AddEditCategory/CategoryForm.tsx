@@ -6,7 +6,7 @@ import { useImageUpload } from "../../hooks/useImageUpload";
 import { isValidEmoji } from "../../utils/emojiUtils";
 import { t } from "../../utils/i18n";
 import Button from "../Button/Button";
-import EmojiInput from "../Form/EmojiInput";
+import EmojiInput from "../Form/EmojiInput/EmojiInput";
 import Form from "../Form/Form";
 import FormField from "../Form/FormField/FormField";
 import IconSelector from "../Form/IconSelector/IconSelector";
