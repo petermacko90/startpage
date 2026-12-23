@@ -13,7 +13,7 @@ import IconSelector from "../Form/IconSelector/IconSelector";
 import ImageUpload from "../Form/ImageUpload";
 import InfoText from "../InfoText/InfoText";
 import OrderInput from "../Form/OrderInput/OrderInput";
-import TextInput from "../Form/TextInput";
+import TextInput from "../Form/TextInput/TextInput";
 
 export default function CategoryForm({
   titleInitial,

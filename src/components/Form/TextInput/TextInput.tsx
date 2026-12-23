@@ -1,5 +1,5 @@
 import type { ChangeEventHandler, KeyboardEvent, RefObject } from "react";
-import { KEY_ENTER } from "../../constants";
+import { KEY_ENTER } from "../../../constants";
 import "./TextInput.css";
 
 export default function TextInput({
