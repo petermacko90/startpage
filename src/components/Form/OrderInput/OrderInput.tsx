@@ -56,7 +56,7 @@ export default function OrderInput<T extends Category | Link>({
           value={value}
           min={min}
           max={max}
-          onChange={(e) => setValue(Number(e.target.value))}
+          readOnly
           hidden
         />
         <Button
