@@ -41,13 +41,14 @@ export default function OrderInput<T extends Category | Link>({
       <div className="order-form-field">
         <label htmlFor="order-input">{t("orderLabel")}</label>
         <Button
+          title={t("moveBackward")}
           disabled={isDisabled || isOnlyOneItem()}
           action={() => {
             if (value <= min) return;
             setValue((prevValue) => prevValue - 1);
           }}
         >
-          <ChevronLeft size={16} />
+          <ChevronLeft size={16} aria-hidden="true" />
         </Button>
         <input
           type="number"
@@ -59,13 +60,14 @@ export default function OrderInput<T extends Category | Link>({
           hidden
         />
         <Button
+          title={t("moveForward")}
           disabled={isDisabled || isOnlyOneItem()}
           action={() => {
             if (value >= max) return;
             setValue((prevValue) => prevValue + 1);
           }}
         >
-          <ChevronRight size={16} />
+          <ChevronRight size={16} aria-hidden="true" />
         </Button>
       </div>
       <OrderHint value={value} items={hintItems} />

@@ -1,6 +1,7 @@
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, expect, it, vi } from "vitest";
+import { ChevronLeft } from "@material-symbols-svg/react/icons/chevron-left";
 import Button from "./Button";
 
 describe("Button", () => {
@@ -41,5 +42,17 @@ describe("Button", () => {
     const button = screen.getByRole("button");
     await user.click(button);
     expect(action).not.toHaveBeenCalled();
+  });
+
+  it("should have the same text in title and aria-label if passed in", () => {
+    render(
+      <Button action={action} title="Test">
+        <ChevronLeft size={16} aria-hidden="true" />
+      </Button>,
+    );
+
+    const button = screen.getByRole("button");
+    expect(button).toHaveAttribute("title", "Test");
+    expect(button).toHaveAttribute("aria-label", "Test");
   });
 });

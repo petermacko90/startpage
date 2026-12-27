@@ -111,6 +111,14 @@
     "message": "Odkaz vymazaný",
     "description": "Text of Undo Toast in CategoryModal."
   },
+  "moveBackward": {
+    "message": "Presunúť dozadu",
+    "description": "Label of backward button in OrderInput"
+  },
+  "moveForward": {
+    "message": "Presunúť dopredu",
+    "description": "Label of forward button in OrderInput"
+  },
   "noBookmarksSelected": {
     "message": "Nie sú vybrané žiadne záložky.",
     "description": "Error message shown when user doesn't select any bookmark folder in BookmarksImportDialog."

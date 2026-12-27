@@ -6,12 +6,14 @@ export default function Button({
   children,
   type = "default",
   disabled,
+  title,
   buttonRef,
 }: {
   action: MouseEventHandler<HTMLButtonElement>;
   children: ReactNode;
   type?: "default" | "danger";
   disabled?: boolean;
+  title?: string;
   buttonRef?: RefObject<HTMLButtonElement | null>;
 }) {
   return (
@@ -20,6 +22,8 @@ export default function Button({
       className={`button ${type}`}
       onClick={action}
       disabled={disabled}
+      title={title}
+      aria-label={title}
       ref={buttonRef}
     >
       {children}

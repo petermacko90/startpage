@@ -111,6 +111,14 @@
     "message": "Link deleted",
     "description": "Text of Undo Toast in CategoryModal."
   },
+  "moveBackward": {
+    "message": "Move backward",
+    "description": "Label of backward button in OrderInput"
+  },
+  "moveForward": {
+    "message": "Move forward",
+    "description": "Label of forward button in OrderInput"
+  },
   "noBookmarksSelected": {
     "message": "No bookmarks selected.",
     "description": "Error message shown when user doesn't select any bookmark folder in BookmarksImportDialog."
