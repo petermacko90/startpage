@@ -4,7 +4,7 @@ import { ChevronRight } from "@material-symbols-svg/react/icons/chevron-right";
 import type { Category, Link } from "../../../state/models";
 import { t } from "../../../utils/i18n";
 import Button from "../../Button/Button";
-import OrderHint from "./OrderHint";
+import OrderHint from "./OrderHint/OrderHint";
 import "./OrderInput.css";
 
 export default function OrderInput<T extends Category | Link>({

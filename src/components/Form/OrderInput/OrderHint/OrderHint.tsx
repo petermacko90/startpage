@@ -1,5 +1,5 @@
-import type { Category, Link } from "../../../state/models";
-import { t } from "../../../utils/i18n";
+import type { Category, Link } from "../../../../state/models";
+import { t } from "../../../../utils/i18n";
 import "./OrderHint.css";
 
 export default function OrderHint<T extends Category | Link>({

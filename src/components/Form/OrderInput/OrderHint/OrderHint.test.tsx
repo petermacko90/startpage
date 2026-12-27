@@ -1,6 +1,6 @@
 import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
-import type { Link } from "../../../state/models";
+import type { Link } from "../../../../state/models";
 import OrderHint from "./OrderHint";
 
 describe("OrderHint", () => {
