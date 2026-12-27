@@ -11,7 +11,7 @@ import { useDialog } from "../../hooks/useDialog";
 import { useErrorToast } from "../../hooks/useErrorToast";
 import Button from "../Button/Button";
 import Dialog from "../Dialog/Dialog";
-import ImageUpload from "../Form/ImageUpload";
+import ImageUpload from "../Form/ImageUpload/ImageUpload";
 import Toast from "../Toast/Toast";
 
 export default function WallpaperDialog({

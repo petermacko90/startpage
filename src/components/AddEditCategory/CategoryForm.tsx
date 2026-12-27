@@ -10,7 +10,7 @@ import EmojiInput from "../Form/EmojiInput/EmojiInput";
 import Form from "../Form/Form";
 import FormField from "../Form/FormField/FormField";
 import IconSelector from "../Form/IconSelector/IconSelector";
-import ImageUpload from "../Form/ImageUpload";
+import ImageUpload from "../Form/ImageUpload/ImageUpload";
 import InfoText from "../InfoText/InfoText";
 import OrderInput from "../Form/OrderInput/OrderInput";
 import TextInput from "../Form/TextInput/TextInput";

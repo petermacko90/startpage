@@ -4,9 +4,9 @@ import {
   type ReactNode,
   type RefObject,
 } from "react";
-import { KEY_ENTER, KEY_SPACE } from "../../constants";
-import { t } from "../../utils/i18n";
-import Button from "../Button/Button";
+import { KEY_ENTER, KEY_SPACE } from "../../../constants";
+import { t } from "../../../utils/i18n";
+import Button from "../../Button/Button";
 import "./ImageUpload.css";
 
 export default function ImageUpload({
