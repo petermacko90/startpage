@@ -1,7 +1,7 @@
 import { useState, type Dispatch, type SetStateAction } from "react";
 import { Add } from "@material-symbols-svg/react/icons/add";
 import { Remove } from "@material-symbols-svg/react/icons/remove";
-import { t } from "../../utils/i18n";
+import { t } from "../../../utils/i18n";
 import "./BookmarkItems.css";
 
 export default function BookmarkItems({

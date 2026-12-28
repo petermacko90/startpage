@@ -2,7 +2,7 @@ import { useRef, useState } from "react";
 import { Bookmarks } from "@material-symbols-svg/react/icons/bookmarks";
 import { t } from "../../utils/i18n";
 import AddImportCategoryButton from "../Button/AddImportCategoryButton/AddImportCategoryButton";
-import BookmarksImportDialog from "./BookmarksImportDialog";
+import BookmarksImportDialog from "./BookmarksImportDialog/BookmarksImportDialog";
 
 export default function BookmarksImport() {
   const [showDialog, setShowDialog] = useState(false);
