@@ -4,7 +4,7 @@ import type {
   ReactNode,
 } from "react";
 import { createPortal } from "react-dom";
-import CloseButton from "./CloseButton";
+import CloseButton from "./CloseButton/CloseButton";
 import "./Dialog.css";
 
 export default function Dialog({
@@ -37,7 +37,7 @@ export default function Dialog({
       <div className="dialog-header">
         <div></div>
         <div className="dialog-title overflow">{title}</div>
-        <CloseButton action={() => onCloseButtonClick()} />
+        <CloseButton action={onCloseButtonClick} />
       </div>
       <div className="dialog-content">{children}</div>
     </dialog>,
