@@ -9,5 +9,7 @@ export default defineConfig({
     },
     setupFiles: "src/test/setup.ts",
     environment: "happy-dom",
+    isolate: false,
+    maxWorkers: 4,
   },
 });
