@@ -1,4 +1,4 @@
-import { useState, type Dispatch, type SetStateAction } from "react";
+import { Fragment, useState, type Dispatch, type SetStateAction } from "react";
 import { Add } from "@material-symbols-svg/react/icons/add";
 import { Remove } from "@material-symbols-svg/react/icons/remove";
 import { t } from "../../../utils/i18n";
@@ -28,7 +28,7 @@ export default function BookmarkItems({
       {bookmarkItems.length === 0 && <div>{t("noItems")}</div>}
       {bookmarkItems.map((bookmarkItem) => {
         return (
-          <>
+          <Fragment key={bookmarkItem.id}>
             <div className="bookmark-item overflow">
               {bookmarkItem.url ? (
                 <div
@@ -45,11 +45,17 @@ export default function BookmarkItems({
                     onChange={(e) =>
                       handleCheck(bookmarkItem.id, e.target.checked)
                     }
+                    aria-label={bookmarkItem.title}
                   />
                   <button
                     className="folder-button"
                     onClick={() => toggleNested(bookmarkItem.id)}
                     title={bookmarkItem.title}
+                    aria-label={
+                      showNested[bookmarkItem.id]
+                        ? t("collapse", bookmarkItem.title)
+                        : t("expand", bookmarkItem.title)
+                    }
                   >
                     <span>
                       {showNested[bookmarkItem.id] ? (
@@ -70,7 +76,7 @@ export default function BookmarkItems({
                 setSelectedBookmarks={setSelectedBookmarks}
               />
             )}
-          </>
+          </Fragment>
         );
       })}
     </div>

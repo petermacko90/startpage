@@ -23,6 +23,16 @@
     "message": "Close",
     "description": "Title or label of close button."
   },
+  "collapse": {
+    "message": "Collapse $item$",
+    "description": "aria-label of collapse/expand button in BookmarkItems in expanded state",
+    "placeholders": {
+      "item": {
+        "content": "$1",
+        "example": "Bookmarks Menu"
+      }
+    }
+  },
   "deleteCategory": {
     "message": "Delete Category",
     "description": "Label of 'Delete Category' button in CategoryForm."
@@ -50,6 +60,16 @@
   "emojiNotValid": {
     "message": "Please insert one emoji",
     "description": "Error message shown when emoji doesn't pass validation in AddEditLink and CategoryForm."
+  },
+  "expand": {
+    "message": "Expand $item$",
+    "description": "aria-label of collapse/expand button in BookmarkItems in collapsed state",
+    "placeholders": {
+      "item": {
+        "content": "$1",
+        "example": "Bookmarks Menu"
+      }
+    }
   },
   "failedToFetchImage": {
     "message": "Failed to fetch image from IndexedDB",

@@ -23,6 +23,16 @@
     "message": "Zavrieť",
     "description": "Title or label of close button."
   },
+  "collapse": {
+    "message": "Zbaliť $item$",
+    "description": "aria-label of collapse/expand button in BookmarkItems in expanded state",
+    "placeholders": {
+      "item": {
+        "content": "$1",
+        "example": "Bookmarks Menu"
+      }
+    }
+  },
   "deleteCategory": {
     "message": "Vymazať kategóriu",
     "description": "Label of 'Delete Category' button in CategoryForm."
@@ -50,6 +60,16 @@
   "emojiNotValid": {
     "message": "Vložte prosím jedno emoji",
     "description": "Error message shown when emoji doesn't pass validation in AddEditLink and CategoryForm."
+  },
+  "expand": {
+    "message": "Rozbaliť $item$",
+    "description": "aria-label of collapse/expand button in BookmarkItems in collapsed state",
+    "placeholders": {
+      "item": {
+        "content": "$1",
+        "example": "Bookmarks Menu"
+      }
+    }
   },
   "failedToFetchImage": {
     "message": "Nepodarilo sa načítať obrázok z IndexedDB",
