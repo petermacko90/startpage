@@ -14,6 +14,9 @@ vi.stubGlobal("browser", {
       },
     ),
   },
+  bookmarks: {
+    getTree: vi.fn().mockResolvedValue([]),
+  },
 });
 
 afterEach(() => {
