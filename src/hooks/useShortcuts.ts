@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
+import { handleNumericKeys } from "../utils/keys/handleNumericKeys";
 
-export function useShowShortcutHints() {
+export function useShortcuts() {
   const [isAppFocused, setIsAppFocused] = useState<boolean>(
     document.hasFocus(),
   );
@@ -44,5 +45,18 @@ export function useShowShortcutHints() {
     return () => observer.disconnect();
   }, []);
 
-  return isAppFocused && !isAnyModalOpen;
+  useEffect(() => {
+    function handleKeyDown(e: KeyboardEvent) {
+      if (document.querySelector("dialog:modal") !== null) return;
+
+      handleNumericKeys(e, () =>
+        document.querySelectorAll<HTMLButtonElement>(".category-button"),
+      );
+    }
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, []);
+
+  return { showShortcutHints: isAppFocused && !isAnyModalOpen };
 }
