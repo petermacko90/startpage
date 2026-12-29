@@ -42,6 +42,7 @@ export default function OrderInput<T extends Category | Link>({
         <label htmlFor="order-input">{t("orderLabel")}</label>
         <Button
           title={t("moveBackward")}
+          aria-label={t("moveBackward")}
           disabled={isDisabled || isOnlyOneItem()}
           action={() => {
             if (value <= min) return;
@@ -61,6 +62,7 @@ export default function OrderInput<T extends Category | Link>({
         />
         <Button
           title={t("moveForward")}
+          aria-label={t("moveForward")}
           disabled={isDisabled || isOnlyOneItem()}
           action={() => {
             if (value >= max) return;

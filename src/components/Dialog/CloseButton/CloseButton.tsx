@@ -9,8 +9,13 @@ export default function CloseButton({
   action: MouseEventHandler<HTMLButtonElement>;
 }) {
   return (
-    <button title={t("close")} className="close-button" onClick={action}>
-      <Close size={20} />
+    <button
+      title={t("close")}
+      aria-label={t("close")}
+      className="close-button"
+      onClick={action}
+    >
+      <Close size={20} aria-hidden="true" />
     </button>
   );
 }

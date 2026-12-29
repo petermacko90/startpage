@@ -15,7 +15,7 @@ export default function EditButton({
       aria-label={t("edit")}
       onClick={action}
     >
-      <EditSquare size={20} />
+      <EditSquare size={20} aria-hidden="true" />
     </button>
   );
 }

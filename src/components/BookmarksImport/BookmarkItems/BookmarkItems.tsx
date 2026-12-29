@@ -59,9 +59,9 @@ export default function BookmarkItems({
                   >
                     <span>
                       {showNested[bookmarkItem.id] ? (
-                        <Remove size={20} />
+                        <Remove size={20} aria-hidden="true" />
                       ) : (
-                        <Add size={20} />
+                        <Add size={20} aria-hidden="true" />
                       )}
                     </span>
                     <span>{bookmarkItem.title}</span>
