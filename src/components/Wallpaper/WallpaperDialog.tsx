@@ -62,9 +62,7 @@ export default function WallpaperDialog({
       uploadButtonRef.current?.focus();
 
       setBackgroundUrl((prevValue) => {
-        if (prevValue) {
-          URL.revokeObjectURL(prevValue);
-        }
+        URL.revokeObjectURL(prevValue!);
         return null;
       });
     } catch (error) {
@@ -86,7 +84,7 @@ export default function WallpaperDialog({
         showDelete={backgroundUrl !== null}
         deleteLabel={t("wallpaperRemove")}
         handleUpload={handleBackgroundUpload}
-        handleDelete={() => handleBackgroundRemove()}
+        handleDelete={handleBackgroundRemove}
         focusRef={uploadButtonRef}
       >
         <Button action={close}>Close</Button>
