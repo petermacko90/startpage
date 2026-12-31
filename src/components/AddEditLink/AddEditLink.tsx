@@ -22,7 +22,6 @@ import "./AddEditLink.css";
 
 export default function AddEditLink({
   categoryId,
-  linkCount,
   linkId,
   cancel,
   textInputRef,
@@ -31,7 +30,6 @@ export default function AddEditLink({
   iconSelectorRef,
 }: {
   categoryId: Category["id"];
-  linkCount: number;
   linkId: Link["id"] | null;
   cancel: () => void;
   textInputRef: RefObject<HTMLInputElement | null>;
@@ -40,7 +38,8 @@ export default function AddEditLink({
   iconSelectorRef?: RefObject<HTMLInputElement | null>;
 }) {
   const state = useContext(StateContext);
-  const links = selectLinks(state)(categoryId);
+  const links = selectLinks(state)(categoryId)!;
+  const linkCount = links.length;
 
   let link: Link | undefined = undefined;
   if (linkId) {
@@ -188,7 +187,7 @@ export default function AddEditLink({
           value={order}
           max={link ? linkCount - 1 : linkCount}
           setValue={setOrder}
-          items={[...links!]}
+          items={[...links]}
           itemId={linkId}
           isDisabled={isSynced}
         />

@@ -118,7 +118,6 @@ export default function CategoryModal({
         <AddEditLink
           key={category.links.length}
           categoryId={category.id}
-          linkCount={category.links.length}
           linkId={null}
           cancel={() => {
             setIsAddingLink(false);
@@ -131,7 +130,6 @@ export default function CategoryModal({
         <AddEditLink
           key={editLinkId}
           categoryId={category.id}
-          linkCount={category.links.length}
           linkId={editLinkId}
           cancel={() => {
             setEditLinkId(null);
