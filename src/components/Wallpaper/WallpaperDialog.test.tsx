@@ -105,4 +105,54 @@ describe("WallpaperDialog", () => {
     expect(removeImage).toHaveBeenCalledWith(BACKGROUND_KEY);
     expect(screen.getByRole("button", { name: /upload/i })).toHaveFocus();
   });
+
+  it("displays a toast when saving fails", async () => {
+    const consoleSpy = vi.spyOn(console, "error").mockImplementation(() => {});
+
+    vi.mocked(saveImage).mockRejectedValueOnce(new Error("failed to save"));
+    const user = userEvent.setup();
+
+    render(
+      <WallpaperDialog
+        close={closeMock}
+        backgroundUrl={null}
+        setBackgroundUrl={vi.fn()}
+      />,
+    );
+
+    const fileInput = screen.getByLabelText("uploadImage");
+
+    const imageFile = new File(["(binary-data)"], "wallpaper.png", {
+      type: "image/png",
+    });
+
+    await user.upload(fileInput, imageFile);
+    const toast = screen.getByRole("alert");
+    expect(toast).toBeInTheDocument();
+    expect(toast).toHaveTextContent("failedToSetWallpaper");
+
+    consoleSpy.mockRestore();
+  });
+
+  it("displays a toast when removing fails", async () => {
+    const consoleSpy = vi.spyOn(console, "error").mockImplementation(() => {});
+
+    vi.mocked(removeImage).mockRejectedValueOnce(new Error("failed to save"));
+    const user = userEvent.setup();
+
+    render(
+      <WallpaperDialog
+        close={closeMock}
+        backgroundUrl={"img"}
+        setBackgroundUrl={vi.fn()}
+      />,
+    );
+
+    await user.click(screen.getByRole("button", { name: /wallpaperRemove/i }));
+    const toast = screen.getByRole("alert");
+    expect(toast).toBeInTheDocument();
+    expect(toast).toHaveTextContent("failedToRemoveWallpaper");
+
+    consoleSpy.mockRestore();
+  });
 });
