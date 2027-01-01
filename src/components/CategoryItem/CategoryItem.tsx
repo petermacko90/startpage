@@ -5,7 +5,7 @@ import { useDragAndDrop } from "../../hooks/dragAndDrop/useDragAndDrop";
 import { getHostname } from "../../utils/url/getHostname";
 import { t } from "../../utils/i18n";
 import CategoryModal from "../CategoryModal/CategoryModal";
-import EditCategory from "../AddEditCategory/EditCategory";
+import EditCategoryDialog from "../AddEditCategory/EditCategoryDialog";
 import EditButton from "../Button/EditButton/EditButton";
 import NumberBadge from "../NumberBadge/NumberBadge";
 import PageIcon from "../PageIcon/PageIcon";
@@ -81,7 +81,7 @@ export default function CategoryItem({
         />
       )}
       {showEditCategory && (
-        <EditCategory
+        <EditCategoryDialog
           category={category}
           close={() => {
             setIdToFocus(category.id);

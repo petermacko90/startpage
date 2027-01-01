@@ -9,7 +9,7 @@ import { t } from "../../utils/i18n";
 import Dialog from "../Dialog/Dialog";
 import CategoryForm from "./CategoryForm";
 
-export default function EditCategory({
+export default function EditCategoryDialog({
   category,
   close,
   handleDeleteCategory,
