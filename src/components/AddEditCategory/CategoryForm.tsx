@@ -138,7 +138,7 @@ export default function CategoryForm({
       />
       <div className="buttons-container">
         <Button action={validateAndSave}>{t("save")}</Button>
-        <Button action={() => close()}>{t("close")}</Button>
+        <Button action={close}>{t("close")}</Button>
         {handleDeleteCategory && (
           <Button type="danger" action={handleDeleteCategory}>
             {t("deleteCategory")}

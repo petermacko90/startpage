@@ -323,7 +323,7 @@ describe("AddEditLink", () => {
       await user.click(uploadRadio);
       const fileInput = screen.getByLabelText("uploadIcon");
 
-      const imageFile = new File(["(binary-data)"], "wallpaper.png", {
+      const imageFile = new File(["(binary-data)"], "icon.png", {
         type: "image/png",
       });
 
