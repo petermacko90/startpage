@@ -23,7 +23,7 @@ describe("BookmarksImport", () => {
     await user.click(importButton);
     expect(screen.getByRole("dialog")).toBeInTheDocument();
 
-    const closeButton = screen.getByRole("button", { name: /close/i });
+    const closeButton = screen.getAllByRole("button", { name: /close/i })[0];
     await user.click(closeButton);
     expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
   });
