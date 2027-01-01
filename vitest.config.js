@@ -5,7 +5,12 @@ export default defineConfig({
     coverage: {
       provider: "v8",
       include: ["src/**/*.{ts,tsx}"],
-      exclude: ["src/main.tsx", "src/constants.ts", "src/state/models.ts"],
+      exclude: [
+        "src/test/**",
+        "src/main.tsx",
+        "src/constants.ts",
+        "src/state/models.ts",
+      ],
     },
     setupFiles: "src/test/setup.ts",
     environment: "happy-dom",
