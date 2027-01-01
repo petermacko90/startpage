@@ -14,7 +14,7 @@ import { useFocusById } from "../../hooks/focus/useFocusById";
 import { getNeighborId } from "../../utils/getNeighborId";
 import { handleArrowKeys } from "../../utils/keys/handleArrowKeys";
 import { t } from "../../utils/i18n";
-import AddCategory from "../AddEditCategory/AddCategory";
+import AddCategoryContainer from "../AddEditCategory/AddCategoryContainer";
 import BookmarksImport from "../BookmarksImport/BookmarksImport";
 import CategoryItem from "../CategoryItem/CategoryItem";
 import Toast from "../Toast/Toast";
@@ -74,7 +74,7 @@ export default function CategoryList({
           refCallback={refCallback}
         />
       ))}
-      <AddCategory
+      <AddCategoryContainer
         setIdToFocus={setIdToFocus}
         addCategoryButtonRef={addCategoryButtonRef}
       />

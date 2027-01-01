@@ -9,7 +9,7 @@ import { t } from "../../utils/i18n";
 import AddCategoryDialog from "./AddCategoryDialog";
 import AddImportCategoryButton from "../Button/AddImportCategoryButton/AddImportCategoryButton";
 
-export default function AddCategory({
+export default function AddCategoryContainer({
   setIdToFocus,
   addCategoryButtonRef,
 }: {
