@@ -192,7 +192,7 @@ export default function AddEditLink({
           isDisabled={isSynced}
         />
         <div className="buttons-container">
-          <Button action={() => handleSave()}>{t("save")}</Button>
+          <Button action={handleSave}>{t("save")}</Button>
           <Button action={cancel}>{t("cancel")}</Button>
           {linkId && !isSynced && (
             <Button

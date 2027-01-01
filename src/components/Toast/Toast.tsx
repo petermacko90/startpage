@@ -28,7 +28,7 @@ export default function Toast(props: UndoToastProps | ErrorToastProps) {
     >
       <span className="toast-text">{props.text}</span>
       {props.type === "undo" && (
-        <Button action={() => props.undo()} buttonRef={props.undoButtonRef}>
+        <Button action={props.undo} buttonRef={props.undoButtonRef}>
           {t("undo")}
         </Button>
       )}

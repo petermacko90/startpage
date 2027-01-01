@@ -97,7 +97,7 @@ export default function BookmarksImportDialog({
       </label>
       <InfoText text={t("importBookmarksInfo")} />
       <div className="buttons-container mt">
-        <Button action={() => handleImport()}>{t("import")}</Button>
+        <Button action={handleImport}>{t("import")}</Button>
         <Button action={handleCloseButtonClick}>{t("close")}</Button>
       </div>
       <Toast type="error" show={isError} text={errorMessage} />

@@ -105,10 +105,10 @@ export default function CategoryModal({
       />
       <div className="buttons-container">
         {category.links.length > 1 && (
-          <Button action={() => openAllLinks()}>{t("openAllLinks")}</Button>
+          <Button action={openAllLinks}>{t("openAllLinks")}</Button>
         )}
         {!category.bookmarkFolderId && (
-          <Button action={() => handleAddLink()} buttonRef={addLinkButtonRef}>
+          <Button action={handleAddLink} buttonRef={addLinkButtonRef}>
             <span>{t("addLink")}</span>
           </Button>
         )}
